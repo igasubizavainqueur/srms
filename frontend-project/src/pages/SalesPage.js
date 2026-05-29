@@ -91,7 +91,7 @@ function SalesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label className="block text-gray-700 text-sm mb-1">Invoice Number</label>
-              <input type="number" name="invoiceNumber" value={formData.invoiceNumber} onChange={handleChange} className="w-full p-2 border rounded" placeholder="e.g. 301" required disabled={isEditing} />
+              <input type="number" name="invoiceNumber" value={formData.invoiceNumber} onChange={handleChange} className="w-full p-2 border rounded" placeholder="like 021" required disabled={isEditing} />
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">Sales Date</label>
@@ -108,11 +108,11 @@ function SalesPage() {
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">Total Amount Paid (RWF)</label>
-              <input type="number" step="0.01" name="totalAmountPaid" value={formData.totalAmountPaid} onChange={handleChange} className="w-full p-2 border rounded" placeholder="e.g. 50000" required />
+              <input type="number" step="0.01" name="totalAmountPaid" value={formData.totalAmountPaid} onChange={handleChange} className="w-full p-2 border rounded" placeholder="like 50000 frw" required />
             </div>
           </div>
           <div className="flex space-x-2 mt-4">
-            <button type="submit" className="bg-blue-800 hover:bg-blue-900 text-white font-bold py-2 px-4 rounded">
+            <button type="submit" className="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded">
               {isEditing ? "Update Sale" : "Add Sale"}
             </button>
             {isEditing && (

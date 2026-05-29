@@ -66,7 +66,7 @@ function ReportsPage() {
 
       <div className="flex flex-wrap gap-2 mb-6">
         <button onClick={() => fetchReport("all")} className="bg-gray-600 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded">All Sales</button>
-        <button onClick={() => fetchReport("daily")} className="bg-blue-800 hover:bg-blue-900 text-white font-bold py-2 px-4 rounded">Daily Report</button>
+        <button onClick={() => fetchReport("daily")} className="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded">Daily Report</button>
         <button onClick={() => fetchReport("weekly")} className="bg-green-700 hover:bg-green-800 text-white font-bold py-2 px-4 rounded">Weekly Report</button>
         <button onClick={() => fetchReport("monthly")} className="bg-purple-700 hover:bg-purple-800 text-white font-bold py-2 px-4 rounded">Monthly Report</button>
       </div>

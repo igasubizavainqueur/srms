@@ -57,26 +57,26 @@ function CustomerPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label className="block text-gray-700 text-sm mb-1">Customer Number</label>
-              <input type="number" name="customerNumber" value={formData.customerNumber} onChange={handleChange} className="w-full p-2 border rounded" placeholder="e.g. 101" required />
+              <input type="number" name="customerNumber" value={formData.customerNumber} onChange={handleChange} className="w-full p-2 border rounded" placeholder="like 001" required />
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">First Name</label>
-              <input type="text" name="firstName" value={formData.firstName} onChange={handleChange} className="w-full p-2 border rounded" placeholder="John" required />
+              <input type="text" name="firstName" value={formData.firstName} onChange={handleChange} className="w-full p-2 border rounded" placeholder="firstname" required />
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">Last Name</label>
-              <input type="text" name="lastName" value={formData.lastName} onChange={handleChange} className="w-full p-2 border rounded" placeholder="Doe" required />
+              <input type="text" name="lastName" value={formData.lastName} onChange={handleChange} className="w-full p-2 border rounded" placeholder="lastname" required />
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">Telephone</label>
-              <input type="text" name="telephone" value={formData.telephone} onChange={handleChange} className="w-full p-2 border rounded" placeholder="+250 788 123 456" required />
+              <input type="text" name="telephone" value={formData.telephone} onChange={handleChange} className="w-full p-2 border rounded" placeholder="+250 700 000 00" required />
             </div>
             <div className="md:col-span-2">
               <label className="block text-gray-700 text-sm mb-1">Address</label>
-              <textarea name="address" value={formData.address} onChange={handleChange} className="w-full p-2 border rounded" placeholder="Kigali, Rwanda" rows="2" required></textarea>
+              <textarea name="address" value={formData.address} onChange={handleChange} className="w-full p-2 border rounded" placeholder="rwanda-gicumbi" rows="2" required></textarea>
             </div>
           </div>
-          <button type="submit" className="mt-4 bg-blue-800 hover:bg-blue-900 text-white font-bold py-2 px-4 rounded">Add Customer</button>
+          <button type="submit" className="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded">Add Customer</button>
         </form>
       </div>
 

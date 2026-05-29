@@ -57,22 +57,22 @@ function ProductPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label className="block text-gray-700 text-sm mb-1">Product Code</label>
-              <input type="number" name="productCode" value={formData.productCode} onChange={handleChange} className="w-full p-2 border rounded" placeholder="e.g. 201" required />
+              <input type="number" name="productCode" value={formData.productCode} onChange={handleChange} className="w-full p-2 border rounded" placeholder="like 01" required />
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">Product Name</label>
-              <input type="text" name="productName" value={formData.productName} onChange={handleChange} className="w-full p-2 border rounded" placeholder="e.g. Laptop" required />
+              <input type="text" name="productName" value={formData.productName} onChange={handleChange} className="w-full p-2 border rounded" placeholder="like: compuerr" required />
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">Quantity Sold</label>
-              <input type="number" name="quantitySold" value={formData.quantitySold} onChange={handleChange} className="w-full p-2 border rounded" placeholder="e.g. 10" required />
+              <input type="number" name="quantitySold" value={formData.quantitySold} onChange={handleChange} className="w-full p-2 border rounded" placeholder="like: 5" required />
             </div>
             <div>
               <label className="block text-gray-700 text-sm mb-1">Unit Price (RWF)</label>
-              <input type="number" step="0.01" name="unitPrice" value={formData.unitPrice} onChange={handleChange} className="w-full p-2 border rounded" placeholder="e.g. 1500.00" required />
+              <input type="number" step="0.01" name="unitPrice" value={formData.unitPrice} onChange={handleChange} className="w-full p-2 border rounded" placeholder="like 1500.00 frw" required />
             </div>
           </div>
-          <button type="submit" className="mt-4 bg-blue-800 hover:bg-blue-900 text-white font-bold py-2 px-4 rounded">Add Product</button>
+          <button type="submit" className="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded">Add Product</button>
         </form>
       </div>
 
